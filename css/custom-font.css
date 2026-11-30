@@ -1,0 +1,33 @@
+@font-face {
+  font-family: "JHLST";
+  src: url("/fonts/JHLST.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+html,
+body,
+.main,
+.post-content,
+.post-body,
+p,
+li,
+blockquote,
+span,
+div,
+h1, h2, h3, h4, h5, h6,
+.post-title, .page-title,
+.nav-menu, .nav-item,
+button, input, textarea,
+table, th, td {
+  font-family: "Meslo LG", "JHLST", "PingFang SC", "Microsoft YaHei", sans-serif !important;
+  font-size: 16px;
+}
+
+/* 单独覆盖代码块，不受上面规则影响，使用等宽字体 */
+pre,
+code,
+.hljs {
+  font-family: "Cascadia Code", "Cascadia Mono", "Consolas", "JetBrains Mono", monospace !important;
+}
