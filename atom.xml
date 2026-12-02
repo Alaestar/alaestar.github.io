@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>ΛlαεΣταг</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://alaestar.github.io/</id>
+  <link href="https://alaestar.github.io/" rel="alternate"/>
+  <link href="https://alaestar.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, ΛlαεΣταг</rights>
+  <subtitle>仍在测试阶段，功能和外观可能不完善。</subtitle>
+  <title>Stellar Whispers</title>
+  <updated>2026-12-02T13:43:17.662Z</updated>
+  <entry>
+    <author>
+      <name>ΛlαεΣταг</name>
+    </author>
+    <id>https://alaestar.github.io/2026/12/02/style-testing/</id>
+    <link href="https://alaestar.github.io/2026/12/02/style-testing/"/>
+    <published>2026-12-02T13:41:37.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>说明：本文仅用于博客主题样式预览，无实际内容。</p>
+</blockquote>
+<h2 id="1-标题层级演示"><a href="#1-标题层级演示" class="headerlink" title="1. 标题层级演示"></a>1.]]>
+    </summary>
+    <title>样式测试</title>
+    <updated>2026-12-02T13:43:17.662Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>ΛlαεΣταг</name>
+    </author>
+    <category term="杂记" scheme="https://alaestar.github.io/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>https://alaestar.github.io/2026/11/30/preamble-to-stellar-whispers/</id>
+    <link href="https://alaestar.github.io/2026/11/30/preamble-to-stellar-whispers/"/>
+    <published>2026-11-30T14:16:54.000Z</published>
+    <summary>
+      <![CDATA[<p>这是本人的第一篇博文。作为一名高中学生，刚刚从海一般宽广的互联网世界当中浮出水面，一时不知该如何下笔。有太多的事情想说，太多的事情想做，也有太多的事情不得不做，使我在奔赴热爱与坚守道路之间摇摆不定。</p>
+<p>我喜欢星星，它象征着遥远而充满希望的未来，于是便将本站命名为]]>
+    </summary>
+    <title>开篇语</title>
+    <updated>2026-11-30T14:46:13.422Z</updated>
+  </entry>
+</feed>

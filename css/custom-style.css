@@ -7,12 +7,12 @@
 }
 
 html {
-  transform: scale(1.25);
+  transform: scale(1.20);
   transform-origin: top left;
-  width: calc(100% / 1.25);
+  width: calc(100% / 1.20);
 }
 
-html,
+/* html,
 body,
 .main,
 .post-content,
@@ -29,17 +29,17 @@ h1, h2, h3, h4, h5, h6,
 button, input, textarea,
 table, th, td {
   font-family: "Georgia", "JHLST", "PingFang SC", "Microsoft YaHei", sans-serif !important;
-}
+} */
 
 /* 单独覆盖代码块，不受上面规则影响，使用等宽字体 */
-pre,
+/* pre,
 code,
 .hljs {
   font-family: "Cascadia Code", "Cascadia Mono", "Consolas", "JetBrains Mono", monospace !important;
-}
+} */
 
-#header #nav ul a,
+/* #header #nav ul a,
 #header a,
 #writing a {
     color: #2eaadc !important;
-}
+} */
