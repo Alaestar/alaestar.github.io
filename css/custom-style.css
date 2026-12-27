@@ -1,10 +1,7 @@
-@font-face {
-  font-family: "JHLST";
-  src: url("/fonts/JHLST.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
+@import url("https://cdn.jsdelivr.net/npm/@automann/maple-mono-cn@7.9.2/dist/regular.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource-variable/montserrat@6.0.1/index.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource-variable/noto-sans-sc@6.0.0/index.css");
+
 
 html {
   transform: scale(1.20);
@@ -12,34 +9,43 @@ html {
   width: calc(100% / 1.20);
 }
 
-/* html,
+html,
 body,
-.main,
-.post-content,
-.post-body,
-p,
-li,
-a,
-blockquote,
-span,
-div,
-h1, h2, h3, h4, h5, h6,
-.post-title, .page-title,
-.nav-menu, .nav-item,
-button, input, textarea,
-table, th, td {
-  font-family: "Georgia", "JHLST", "PingFang SC", "Microsoft YaHei", sans-serif !important;
-} */
+button,
+input,
+textarea,
+select {
+  font-family:
+    "Montserrat Variable",
+    "Noto Sans SC",
+    "Noto Sans SC Variable",
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+  font-weight: 500;
+}
 
-/* 单独覆盖代码块，不受上面规则影响，使用等宽字体 */
-/* pre,
+#nav {
+  font-weight: 500 !important;
+}
+
 code,
-.hljs {
-  font-family: "Cascadia Code", "Cascadia Mono", "Consolas", "JetBrains Mono", monospace !important;
-} */
+kbd,
+samp,
+pre,
+.highlight,
+.highlight pre,
+.highlight code,
+.highlight table,
+.highlight .gutter,
+.highlight .code {
+  font-family:
+    "Maple Mono NF CN",
+    "Maple Mono CN",
+    "Menlo", "Meslo LG",
+    monospace !important;
+}
 
-/* #header #nav ul a,
-#header a,
-#writing a {
-    color: #2eaadc !important;
-} */
+.tagcloud a {
+    font-size: 13px !important;
+}
